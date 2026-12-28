@@ -9,14 +9,12 @@
 
 - 👯 I’m looking to collaborate on **Open-source Java projects**
 
-- 💬 About me 
+- 💬 About me :
     **I'm an Electronics and Communication Engineering graduate with an interest in software development and emerging technologies.**
 
 - 📫 How to reach me **sgondhali374@gmail.com**
 
-📄 Professional experience  
-
- Working as an Associate Software Intern. Working on SEO strategies to improve website visibility and search engine rankings. Gaining practical experience with SEO tools and search engine optimization techniques.
+📄 Professional experience : Working as an Associate Software Intern. Working on SEO strategies to improve website visibility and search engine rankings. Gaining practical experience with SEO tools and search engine optimization techniques.
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
