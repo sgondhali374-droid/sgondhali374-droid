@@ -14,8 +14,9 @@
 
 - 📫 How to reach me **sgondhali374@gmail.com**
 
-📄 Professional experience
- Working as an Associate Software Intern. Learning and exploring SEO concepts and practices. Understanding website optimization and search engine visibility.   Exploring technical aspects of website development. Improving technical and professional skills.
+📄 Professional experience  
+
+ Working as an Associate Software Intern. Working on SEO strategies to improve website visibility and search engine rankings. Gaining practical experience with SEO tools and search engine optimization techniques.
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
