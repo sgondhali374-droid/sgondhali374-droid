@@ -9,11 +9,11 @@
 
 - 👯 I’m looking to collaborate on **Open-source Java projects**
 
-- 💬 Ask me about **Java, SQL, Data Structures, and REST APIs.**
+- 💬 About me **I'm an Electronics and Communication Engineering graduate with an interest in software development and emerging technologies. Technical Skills: Java SQL & MySQL HTML & CSS JavaScript JDBC Git & GitHub**
 
 - 📫 How to reach me **sgondhali374@gmail.com**
 
-- ⚡ Fun fact **I set five alarms two minutes apart and still wake up before the first one.**
+- 📄 Professional experience [Associate Software | PineXToken Labs Current Position Working as an Associate Developer. Learning and exploring SEO concepts and practices. Understanding website optimization and search engine visibility. Exploring technical aspects of website development. Improving technical and professional skills.](Associate Software | PineXToken Labs Current Position Working as an Associate Developer. Learning and exploring SEO concepts and practices. Understanding website optimization and search engine visibility. Exploring technical aspects of website development. Improving technical and professional skills.)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
@@ -29,4 +29,7 @@
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sgondhali374-droid&show_icons=true&locale=en" alt="sgondhali374-droid" /></p>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sgondhali374-droid&" alt="sgondhali374-droid" /></p>
+
+
+
 
