@@ -1,37 +1,83 @@
-<h1 align="center">Hi 👋, I'm Soujanya Gondhali</h1>
-<h3 align="center">A passionate Software developer from India</h3>
+# 👋 Hi, I'm Soujanya Gondhali
+---
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sgondhali374-droid&label=Profile%20views&color=0e75b6&style=flat" alt="sgondhali374-droid" /> </p>
+## 🚀 About Me
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sgondhali374-droid" alt="sgondhali374-droid" /></a> </p>
+I'm a **BE Graduate (2026)** currently working as an **Associate Software Engineer Intern at PinexToken Labs**.
 
-- 🌱 I’m currently learning **Spring Boot, Microservices, React and AWS.**
+I am interested in software development, web technologies, databases, and Search Engine Optimization (SEO).
 
-- 👯 I’m looking to collaborate on **Open-source Java projects**
+I enjoy learning new technologies, exploring practical solutions, and continuously improving my technical skills.
 
-- 💬 About me :
-    **I'm an Electronics and Communication Engineering graduate with an interest in software development and emerging technologies.**
+### 💡 Areas of Interest
 
-- 📫 How to reach me **sgondhali374@gmail.com**
+- Software Development
+- Web Technologies
+- Data Analyst
+- Data Science
+- Java Developer
 
-📄 Professional experience : Working as an Associate Software Intern. Working on SEO strategies to improve website visibility and search engine rankings. Gaining practical experience with SEO tools and search engine optimization techniques.
+---
 
+## 💼 Professional Experience
+
+### Associate Software Intern | PinexToken Labs
+
+**Current Position**
+
+- Working as an Associate Developer.
+- Learning and exploring SEO concepts and practices.
+- Understanding website optimization and search engine visibility.
+- Exploring technical aspects of website development.
+- Improving technical and professional skills.
+
+---
+
+## Languages and Tools 
+<p align="left"> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/MySQL/MySQL-original-wordmark.svg" alt="MySQL" width="40" height="40"/> </a> <a href="https://www.java.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> </p>
+
+### SEO Knowledge
+
+- On-Page SEO
+- Off-Page SEO
+- Technical SEO
+- Keyword Research
+- Crawling and Indexing
+- Website Optimization
+
+---
+
+## 📚 Currently Exploring
+
+- Search Engine Optimization (SEO)
+- Technical SEO
+- Website Performance Optimization
+- Modern Web Technologies
+- Database Management
+- Software Development Practices
+
+---
+
+## 🎓 Education
+
+**Bachelor of Engineering (BE)**
+
+- College: KLE College of Engineering and Technology, Chikodi
+- University: Visvesvaraya Technology University, Belagavi
+- Graduation Year: 2026
+
+---
+---
+
+## 🤝 Let's Connect
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/soujanya gondhali" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="soujanya gondhali" height="30" width="40" /></a>
-<a href="https://instagram.com/soujanya gondhali" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="soujanya gondhali" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/Soujanya Gondhali" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Soujanya Gondhali" height="30" width="40" /></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sgondhali374-droid&show_icons=true&locale=en&layout=compact" alt="sgondhali374-droid" /></p>
+### ⭐ Thanks for visiting my GitHub profile!
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sgondhali374-droid&show_icons=true&locale=en" alt="sgondhali374-droid" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sgondhali374-droid&" alt="sgondhali374-droid" /></p>
-
-
-
+**Keep Learning | Keep Building | Keep Growing 🚀**
 
 
