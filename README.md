@@ -18,6 +18,11 @@ I enjoy learning new technologies, exploring practical solutions, and continuous
 - Java Developer
 
 ---
+### Technical Skills
+- Java
+- SQL
+- HTML
+- JDBC
 
 ## 💼 Professional Experience
 
